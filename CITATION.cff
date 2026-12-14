@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "PRV LAD Coronary: rule-based planning risk volume of the left anterior descending artery on radiotherapy CT, an add-on to MOOSE"
+message: >-
+  If this software is useful in your work, a citation is appreciated.
+  It is asked for, not required by the licence. Please also cite MOOSE and
+  TotalSegmentator as their authors ask.
+type: software
+authors:
+  - family-names: "Braga"
+    given-names: "Henrique Faria"
+    website: "https://radioterapia.ai"
+repository-code: "https://github.com/drhenriquebraga/prv-lad-coronary"
+url: "https://radioterapia.ai"
+abstract: >-
+  An add-on to MOOSE that draws the planning risk volume (PRV) of the left
+  anterior descending coronary artery (LAD) on adult radiotherapy planning CT,
+  including CT without contrast. It uses no trained weights and no atlas: the
+  LAD is placed by anatomical rules in the anterior interventricular groove,
+  over the cardiac chambers segmented by MOOSE and inside the pericardium
+  segmented by TotalSegmentator, and the PRV is one continuous structure with
+  no empty slice. Not a medical device, and not validated for clinical use;
+  every mask is a draft for physician review.
+keywords:
+  - radiotherapy
+  - radiation oncology
+  - cardiac sparing
+  - left anterior descending artery
+  - coronary artery
+  - planning risk volume
+  - organ at risk
+  - auto-contouring
+  - breast cancer
+  - non-contrast CT
+  - MOOSE
+  - TotalSegmentator
+license: Apache-2.0
+version: 1.0.0
+date-released: "2026-12-13"

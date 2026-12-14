@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+nibabel>=5.0
+scikit-image>=0.21
+matplotlib>=3.7
+# pericardio_ts.py also needs TotalSegmentator (Apache-2.0):
+# TotalSegmentator>=2.4

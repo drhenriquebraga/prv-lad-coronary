@@ -1,0 +1,43 @@
+name: Problem report
+description: The PRV is misplaced, broken, or the code fails
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not include patient data.** No CT, no DICOM, no RTSTRUCT, no
+        screenshot with a name, an ID or a date. If the problem only shows on a
+        real case, describe it in words or reproduce it on a public dataset.
+
+        For anything that could expose patient data, use private vulnerability
+        reporting instead — see SECURITY.md.
+  - type: checkboxes
+    id: no-patient-data
+    attributes:
+      label: Patient data
+      options:
+        - label: I have not attached patient data — no images, names, record numbers or dates
+          required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: This add-on, MOOSE, TotalSegmentator and Python
+      placeholder: "prv-lad-coronary 1.0.0, MOOSE 3.0, TotalSegmentator 2.4, Python 3.11"
+    validations:
+      required: true
+  - type: input
+    id: ct
+    attributes:
+      label: CT
+      description: Voxel spacing, orientation, with or without contrast
+      placeholder: "0.98 x 0.98 x 3 mm, LPS, non-contrast"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did, and what happened
+      description: The command, then what you expected, then what you got (the console message helps).
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/drhenriquebraga/prv-lad-coronary/security/advisories/new
+    about: Anything that could expose patient data. Do not open a public issue.
+  - name: Radioterapia.AI
+    url: https://radioterapia.ai
+    about: About the project and the rest of the ecosystem.

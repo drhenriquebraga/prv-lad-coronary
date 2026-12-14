@@ -1,0 +1,22 @@
+PRV LAD Coronary
+Copyright 2026 Henrique Braga
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Support tool. Not validated for clinical use. This software is not a medical
+device. Every mask it produces is a draft that must be reviewed and corrected
+by a qualified physician before any clinical use. The user is responsible for
+the clinical use of its output.
+
+This repository contains no third-party code and no model weights. It is
+designed to read the outputs of two independent projects, which are not
+distributed here and keep their own licenses:
+
+- MOOSE, ENHANCE-PET (https://github.com/ENHANCE-PET/MOOSE).
+  Code: Apache License 2.0. The clin_ct_cardiac weights: CC BY 4.0.
+- TotalSegmentator, Wasserthal et al. (https://github.com/wasserth/TotalSegmentator).
+  Code: Apache License 2.0. The total and trunk_cavities tasks are part of the
+  openly licensed models; check the TotalSegmentator license for each task.
+
+The Python packages listed in requirements.txt are installed by the user from
+their own sources and keep their own licenses.

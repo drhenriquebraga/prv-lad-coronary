@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# medical images and outputs never go into the repository
+*.nii
+*.nii.gz
+*.dcm
+*.npz
+output/
